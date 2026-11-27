@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f1e9">
+    <title>Billetter — Sommerpuls 2028</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/bestill.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html#hjem">
+        <span class="brand-first">SOMMER</span>
+        <span class="brand-last">PULS</span>
+      </a>
+      <nav>
+        <a href="program.html">Program</a>
+        <a href="index.html#sted">Finn stedet</a>
+      </nav>
+      <a class="nav-cta" href="#billetter">Velg billetter <span>↓</span></a>
+    </header>
+
+    <main>
+      <section class="booking-intro">
+        <div class="booking-intro-copy">
+          <p class="eyebrow"><span class="booking-spark">✳</span> 14.–16. JULI 2028 <i></i> MARINEN, TRONDHEIM</p>
+          <h1>Sommeren<br>venter <em>på deg.</em></h1>
+          <p class="booking-description">Tre dager med musikk ved Nidelva. Velg billetten din, så hjelper vi deg videre.</p>
+          <a class="booking-program-link" href="program.html#program-dager">Se programmet <span>↗</span></a>
+        </div>
+        <div class="booking-note">
+          <span class="booking-note-mark">S</span>
+          <p>Én helg.<br>Hele sommerfølelsen.</p>
+          <span class="booking-note-date">TRONDHEIM · SOMMEREN 2028</span>
+        </div>
+      </section>
+
+      <section class="booking-section" id="billetter">
+        <form class="booking-form" id="booking-form">
+          <div class="booking-heading">
+            <p class="eyebrow dark-eyebrow">FINN DIN FESTIVALBILLETT</p>
+            <h2>Velg <em>billett.</em></h2>
+          </div>
+
+          <fieldset class="ticket-options">
+            <legend class="ticket-legend">Velg billettype</legend>
+            <label class="ticket-option">
+              <input type="radio" name="ticket" value="festival" data-name="Festivalpass · 3 dager" data-price="2490" checked>
+              <span class="ticket-copy">
+                <strong>Festivalpass</strong>
+                <span>Alle tre dagene · 14.–16. juli</span>
+              </span>
+              <span class="ticket-price">2 490 <small>kr</small></span>
+            </label>
+
+            <label class="ticket-option">
+              <input type="radio" name="ticket" data-name="Lørdagspass" data-price="990">
+              <span class="ticket-copy">
+                <strong>Lørdagspass</strong>
+                <span>15. juli · Travis Scott og flere</span>
+              </span>
+              <span class="ticket-price">990 <small>kr</small></span>
+            </label>
+
+            <label class="ticket-option">
+              <input type="radio" name="ticket" data-name="Festivalpass VIP · 3 dager" data-price="3990">
+              <span class="ticket-copy">
+                <strong>Festivalpass VIP</strong>
+                <span>Alle tre dagene · eget loungeområde</span>
+              </span>
+              <span class="ticket-price">3 990 <small>kr</small></span>
+            </label>
+          </fieldset>
+
+          <div class="booking-fields">
+            <label class="quantity-field" for="ticket-quantity">
+              <span>Antall billetter</span>
+              <select id="ticket-quantity" name="quantity">
+                <option value="1">1 billett</option>
+                <option value="2">2 billetter</option>
+                <option value="3">3 billetter</option>
+                <option value="4">4 billetter</option>
+                <option value="5">5 billetter</option>
+                <option value="6">6 billetter</option>
+              </select>
+            </label>
+            <label class="email-field" for="booking-email">
+              <span>E-postadresse</span>
+              <input id="booking-email" name="email" type="email" placeholder="deg@epost.no" autocomplete="email" required>
+            </label>
+          </div>
+        </form>
+
+        <aside class="order-card">
+          <div class="order-card-top">
+            <p class="eyebrow">DIN SOMMERPULS</p>
+            <span class="order-spark">✳</span>
+          </div>
+          <h2 id="order-title">En helg<br>å <em>huske.</em></h2>
+          <div class="order-details">
+            <p><span>Dato</span><strong>14.–16. juli 2028</strong></p>
+            <p><span>Sted</span><strong>Marinen, Trondheim</strong></p>
+            <p><span>Billett</span><strong id="summary-ticket">Festivalpass · 3 dager</strong></p>
+            <p><span>Antall</span><strong id="summary-quantity">1 billett</strong></p>
+          </div>
+          <div class="order-total">
+            <span>Sum</span>
+            <strong id="summary-total">2 490 kr</strong>
+          </div>
+         </aside>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="index.html#hjem">
+        <span class="brand-first">SOMMER</span>
+        <span class="brand-last">PULS</span>
+      </a>
+      <p>14.–16. JULI 2028 · MARINEN, TRONDHEIM</p>
+      <small>© SOMMERPULS 2028 · LAGET MED SOMMERFUGLER I MAGEN</small>
+    </footer>
+
+    <script src="booking.js"></script>
+  </body>
+</html>

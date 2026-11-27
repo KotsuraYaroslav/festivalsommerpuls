@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sommerpuls — program</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/program.css">
+</head>
+<body>
+   <header class="topbar">
+      <a class="brand" href="index.html#hjem">
+        <span class="brand-first">SOMMER</span>
+        <span class="brand-last">PULS</span>
+      </a>
+      <nav>
+        <a href="#program-dager">Program</a>
+        <a href="artists.html">Artistene</a>
+      </nav>
+      <a class="nav-cta" href="bestill.html">Sikre deg plass <span>↗</span></a>
+    </header>
+    <main>
+      <section class="day-schedule" id="program-dager">
+        <div class="section-wrap schedule-inner">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow dark-eyebrow">LAG DIN EGEN FESTIVAL</p>
+              <h2>Hva skjer <em>når?</em></h2>
+            </div>
+          </div>
+          <div class="day-tabs">
+            <button class="day-tab active" data-day="fredag">
+              Fre. 14. juli <span>·</span>
+            </button>
+            <button class="day-tab" data-day="lordag">
+              Lør. 15. juli <span>·</span>
+            </button>
+            <button class="day-tab" data-day="sondag">
+              Søn. 16. juli <span>·</span>
+            </button>
+          </div>
+          <div class="schedule-list" id="schedule-list"></div>
+        </div>
+      </section>
+      <section class="artists-cta">
+        <div>
+          <p class="eyebrow">GJØR KLAR FAVORITTLISTA</p>
+          <h2>Finn din neste<br><em>favorittartist.</em></h2>
+        </div>
+        <a class="artists-cta-link" href="artists.html">
+          Se alle artistene <span>↗</span>
+        </a>
+      </section>
+    </main>
+    <footer>
+      <a class="brand footer-brand" href="index.html#hjem">
+        <span class="brand-first">SOMMER</span>
+        <span class="brand-last">PULS</span>
+      </a>
+      <p>14.–16. JULI 2028 · MARINEN, TRONDHEIM</p>
+      <small>© SOMMERPULS 2028 · LAGET MED SOMMERFUGLER I MAGEN</small>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

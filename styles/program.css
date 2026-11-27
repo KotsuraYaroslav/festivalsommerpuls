@@ -1,0 +1,226 @@
+.day-schedule {
+  padding: 86px 0 90px;
+  background: #e9e5dc;
+}
+.schedule-inner .section-heading {
+  margin-bottom: 40px;
+}
+.schedule-intro {
+  margin-bottom: 7px;
+  color: #6d7168;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.day-tabs {
+  display: flex;
+  gap: 36px;
+  border-bottom: 1px solid #c9c5bb;
+}
+.day-tab {
+  padding: 0 0 15px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: #777a70;
+  cursor: pointer;
+  font: 700 12px 'Space Grotesk', sans-serif;
+}
+.day-tab span {
+  margin-left: 9px;
+  color: #b77b22;
+  font-size: 15px;
+}
+.day-tab.active {
+  border-bottom-color: #b77b22;
+  color: #172c31;
+}
+.schedule-list {
+  min-height: 225px;
+}
+.schedule-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 150px 24px;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #d4d0c6;
+}
+.schedule-row time {
+  font-size: 12px;
+  font-weight: 700;
+}
+.schedule-row h3 {
+  margin: 0;
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+.schedule-row p {
+  margin: 0;
+  color: #72766c;
+  font-size: 8px;
+  letter-spacing: .12em;
+}
+.schedule-row .stage {
+  color: #72766c;
+  font-size: 9px;
+}
+.schedule-row .row-spark {
+  color: #b77b22;
+  font-size: 16px;
+}
+.artists-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 62px 8%;
+  border-top: 1px solid #d9d5cb;
+  background: #f4f1e9;
+}
+.artists-cta h2 {
+  margin: 14px 0 0;
+  font-family: 'Fraunces', serif;
+  font-size: 48px;
+  line-height: 1;
+}
+.artists-cta-link {
+  flex: 0 0 auto;
+  padding: 15px 20px;
+  border-radius: 999px;
+  background: #172c31;
+  color: #f4f1e9;
+  font-size: 11px;
+  font-weight: 700;
+}
+.artists-cta-link span {
+  margin-left: 16px;
+}
+.artist-feature {
+  display: grid;
+  min-height: 850px;
+  grid-template-columns: 1fr 1fr;
+  background: #172c31;
+  color: #f4f1e9;
+}
+.artist-feature.image-right .artist-feature-image {
+  order: 2;
+}
+.artist-feature-image {
+  position: relative;
+  min-height: 100%;
+  overflow: hidden;
+  background: #24373b;
+}
+.artist-feature-image img,
+.artist-feature-shade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.artist-feature-image img {
+  object-fit: cover;
+}
+.artist-feature-shade {
+  background: rgba(10, 20, 22, .42);
+}
+.artist-number,
+.artist-photo-label {
+  position: absolute;
+  left: 28px;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.artist-number {
+  top: 28px;
+}
+.artist-photo-label {
+  bottom: 28px;
+}
+.artist-feature-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 70px;
+}
+.artist-feature-copy .eyebrow {
+  color: #d4e9e4;
+}
+.artist-feature-copy h1,
+.artist-feature-copy h2 {
+  margin: 18px 0 24px;
+  color: #f4f1e9;
+  font-family: 'Fraunces', serif;
+  font-size: 72px;
+  font-weight: 600;
+  line-height: .98;
+  letter-spacing: -.05em;
+}
+.artist-feature-copy blockquote {
+  max-width: 520px;
+  margin: 10px 0 18px;
+  color: #c4cdc8;
+  font-family: 'Fraunces', serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.artist-feature-copy blockquote cite {
+  display: block;
+  margin-top: 12px;
+  color: #d4e9e4;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+.artist-feature-day {
+  margin-top: 28px;
+  color: #c4cdc8;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+.artist-feature-day i {
+  margin: 0 8px;
+  color: #b77b22;
+  font-style: normal;
+}
+@media (max-width: 700px) {
+  .artist-feature {
+    min-height: 0;
+  }
+  .artist-feature.image-right .artist-feature-image {
+    order: 0;
+  }
+  .artist-feature-image {
+    height: 58vh;
+    min-height: 360px;
+  }
+  .artist-feature-copy {
+    padding: 48px 8%;
+  }
+  .artist-feature-copy h1,
+  .artist-feature-copy h2 {
+    font-size: 54px;
+  }
+  .schedule-row {
+    grid-template-columns: 60px 1fr 20px;
+  }
+  .schedule-row .stage {
+    display: none;
+  }
+  .day-tabs {
+    gap: 16px;
+  }
+  .artists-cta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

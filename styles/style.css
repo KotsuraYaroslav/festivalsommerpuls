@@ -1,0 +1,388 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #f4f1e9;
+  color: #172c31;
+  font-family: 'Space Grotesk', sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+em {
+  color: #b77b22;
+  font-weight: 600;
+}
+.topbar {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 76px;
+  padding: 0 6.2%;
+  background: #f4f1e9;
+}
+.brand {
+  display: flex;
+  justify-self: start;
+  gap: 5px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: .09em;
+}
+.brand-last {
+  color: #b77b22;
+  font-weight: 700;
+}
+.topbar nav {
+  display: flex;
+  justify-self: center;
+  gap: 36px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.topbar nav a:hover,
+.arrow-link:hover {
+  color: #b77b22;
+}
+.nav-cta {
+  justify-self: end;
+  padding: 12px 19px;
+  border: 1px solid #172c31;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.nav-cta:hover {
+  background: #172c31;
+  color: #f4f1e9;
+}
+.nav-cta span,
+.button span,
+.arrow-link span {
+  margin-left: 14px;
+}
+.hero {
+  position: relative;
+  height: 690px;
+  min-height: 560px;
+  overflow: hidden;
+  color: white;
+  background: #29362b;
+}
+.hero-image,
+.hero-shade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+.hero-image {
+  background: url('../media/concert.jpg') center 48% / cover;
+}
+.hero-shade {
+  background: rgba(17, 26, 22, .48);
+}
+.hero-copy {
+  position: absolute;
+  z-index: 1;
+  top: 17%;
+  left: 10.4%;
+}
+.eyebrow {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .19em;
+}
+.hero .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #eeeee5;
+}
+.hero .eyebrow i {
+  width: 19px;
+  height: 1px;
+  background: #eee;
+}
+.hero h1 {
+  margin: 29px 0 23px;
+  font-family: 'Fraunces', serif;
+  font-size: 110px;
+  font-weight: 600;
+  line-height: .87;
+  letter-spacing: -.065em;
+}
+.hero h1 em {
+  color: #d4e9e4;
+}
+.hero-intro {
+  color: #e0e2d8;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+  margin-top: 32px;
+}
+.button {
+  display: inline-block;
+  padding: 16px 19px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.button-lime {
+  background: #d4e9e4;
+  color: #172c31;
+}
+.button-lime:hover {
+  background: #eff7f4;
+}
+.text-link {
+  font-size: 11px;
+}
+.play {
+  display: inline-grid;
+  width: 27px;
+  height: 27px;
+  margin-right: 8px;
+  border: 1px solid #eeeeee;
+  border-radius: 50%;
+  place-items: center;
+  font-size: 8px;
+}
+.section-wrap {
+  width: 84%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.lineup {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: none;
+  padding: 92px 8% 78px;
+  color: #fff;
+  background: #172c31;
+}
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 34px;
+}
+.eyebrow.dark-eyebrow {
+  color: #74776e;
+}
+.lineup .dark-eyebrow,
+.lineup .lineup-foot {
+  color: #e4e6df;
+}
+.section-heading h2 {
+  margin: 12px 0 0;
+  font-family: 'Fraunces', serif;
+  font-size: 55px;
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -.05em;
+}
+.lineup .section-heading h2 em {
+  color: #b77b22;
+}
+.arrow-link {
+  margin-bottom: 7px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid currentColor;
+  font-size: 11px;
+  font-weight: 700;
+}
+.lineup .arrow-link:hover {
+  color: #b77b22;
+}
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.artist-card {
+  position: relative;
+  height: 410px;
+  overflow: hidden;
+  background: #394439;
+  color: white;
+}
+.artist-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.artist-card:hover img {
+}
+.card-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(10, 15, 13, .5);
+}
+.artist-day {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 8px 10px;
+  background: #f4f1e9;
+  color: #172c31;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.artist-info {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+}
+.artist-info p {
+  margin-bottom: 9px;
+  font-size: 8px;
+  letter-spacing: .14em;
+}
+.artist-info h3 {
+  margin-bottom: 12px;
+  font-family: 'Fraunces', serif;
+  font-size: 37px;
+  font-weight: 600;
+  line-height: .95;
+  letter-spacing: -.04em;
+}
+.artist-info span {
+  font-size: 8px;
+  letter-spacing: .14em;
+}
+.artist-info i {
+  padding: 0 5px;
+  color: #d4e9e4;
+  font-style: normal;
+}
+.card-arrow {
+  position: absolute;
+  right: 22px;
+  bottom: 24px;
+  display: grid;
+  width: 31px;
+  height: 31px;
+  border: 1px solid #eeeeee;
+  border-radius: 50%;
+  place-items: center;
+  font-size: 13px;
+}
+.lineup-foot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 25px;
+  color: #e4e6df;
+  font-size: 8px;
+  letter-spacing: .16em;
+}
+.tiny-spark {
+  color: #b77b22;
+  font-size: 18px;
+}
+.venue {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: center;
+  gap: 8%;
+  padding: 88px 8%;
+  background: #d4e9e4;
+}
+.venue-copy h2 {
+  margin: 18px 0 22px;
+  font-family: 'Fraunces', serif;
+  font-size: 64px;
+  font-weight: 600;
+  line-height: .98;
+  letter-spacing: -.05em;
+}
+.venue-text {
+  max-width: 390px;
+  color: #536267;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.venue-address {
+  margin-top: 25px;
+  font-size: 9px !important;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.venue-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 14px 18px;
+  border-radius: 999px;
+  background: #172c31;
+  color: #f4f1e9;
+  font-size: 10px;
+  font-weight: 700;
+}
+.venue-link span {
+  margin-left: 12px;
+}
+.venue-map {
+  position: relative;
+  min-height: 380px;
+  overflow: hidden;
+  background: #dce3de;
+}
+.venue-map img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+footer {
+  display: flex;
+  min-height: 100px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 25px 6.2%;
+  background: #172c31;
+  color: #f4f1e9;
+}
+footer .brand-first {
+  color: #f4f1e9;
+}
+.footer-brand {
+  font-size: 11px;
+}
+footer > p,
+footer small {
+  margin: 0;
+  color: #c4cdc8;
+  font-size: 8px;
+  letter-spacing: .12em;
+}
